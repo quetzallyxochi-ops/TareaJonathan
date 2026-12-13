@@ -1,0 +1,141 @@
+/* Variables de paleta en gama azul */
+:root {
+    --azul-oscuro: #0f172a;      /* Fondo principal y textos fuertes */
+    --azul-marino: #1e3a8a;      /* Encabezados y acentos principales */
+    --azul-medio: #2563eb;       /* Bordes destacados */
+    --azul-claro: #eff6ff;       /* Fondo de tarjetas secundarias */
+    --azul-borde: #bfdbfe;       /* Líneas divisorias suaves */
+    --blanco: #ffffff;
+    --texto-gris: #334155;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, var(--azul-oscuro) 0%, var(--azul-marino) 100%);
+    color: var(--texto-gris);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+    line-height: 1.6;
+}
+
+.contenedor-principal {
+    background-color: var(--blanco);
+    max-width: 850px;
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    padding: 2.5rem;
+}
+
+/* 1. Estilos del Título */
+.encabezado {
+    text-align: center;
+    margin-bottom: 1.8rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--azul-borde);
+}
+
+.encabezado h1 {
+    color: var(--azul-marino);
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* 2. Estilos de Imagen y Audio */
+.seccion-multimedia {
+    margin-bottom: 2rem;
+}
+
+.marco-imagen {
+    background-color: var(--azul-claro);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(30, 58, 138, 0.2);
+    border: 3px solid var(--azul-medio);
+}
+
+.marco-imagen img {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-height: 480px;
+    object-fit: cover;
+}
+
+.contenedor-audio {
+    margin-top: 1rem;
+    background-color: var(--azul-claro);
+    border: 1px solid var(--azul-borde);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+}
+
+audio {
+    width: 100%;
+    display: block;
+    accent-color: var(--azul-medio);
+}
+
+/* 3. Estilos de la Descripción */
+.seccion-descripcion {
+    margin-bottom: 2rem;
+}
+
+.seccion-descripcion h2 {
+    color: var(--azul-marino);
+    font-size: 1.25rem;
+    margin-bottom: 0.6rem;
+}
+
+.seccion-descripcion p {
+    font-size: 1.05rem;
+    color: var(--texto-gris);
+}
+
+/* 4. Estilos de los Créditos */
+.seccion-creditos {
+    background-color: var(--azul-claro);
+    border-left: 4px solid var(--azul-medio);
+    border-radius: 8px;
+    padding: 1.25rem 1.5rem;
+}
+
+.seccion-creditos h3 {
+    color: var(--azul-marino);
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+}
+
+.seccion-creditos ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.5rem 1.5rem;
+    font-size: 0.95rem;
+}
+
+.seccion-creditos strong {
+    color: var(--azul-oscuro);
+}
+
+/* Adaptación para pantallas pequeñas (celulares) */
+@media (max-width: 600px) {
+    .contenedor-principal {
+        padding: 1.5rem;
+    }
+
+    .encabezado h1 {
+        font-size: 1.5rem;
+    }
+}
